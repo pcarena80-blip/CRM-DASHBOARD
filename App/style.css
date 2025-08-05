@@ -1,0 +1,118 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Times New Roman', Times, serif;
+  background-color: #f8f9fa;
+}
+
+.drag-handle {
+  width: 5px;
+  background: #ccc;
+  cursor: col-resize;
+  transition: background 0.2s ease-in-out;
+}
+.drag-handle:hover {
+  background: #999;
+}
+
+#miniSidebar {
+  width: 5%;
+  background-color: #1f1f1f;
+  color: white;
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#miniSidebar div {
+  padding: 15px 0;
+  font-size: 22px;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+  transition: background 0.3s ease-in-out;
+}
+#miniSidebar div:hover {
+  background-color: #343a40;
+}
+
+#subSidebar {
+  background-color: #f3f3f3;
+  border-right: 1px solid #ddd;
+  padding: 10px;
+  overflow-y: auto;
+  transition: width 0.2s ease-in-out;
+}
+#subSidebar h6 {
+  color: #495057;
+  font-weight: 600;
+}
+#subList {
+  margin: 0;
+  padding: 0;
+}
+
+#subList li {
+  list-style: none;
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #e9ecef;
+  transition: background-color 0.2s ease-in-out;
+}
+#subList li:hover {
+  background-color: #dee2e6;
+}
+
+#mainContent {
+  background-color: #fff;
+  overflow-y: auto;
+}
+#mainContent h5 {
+  font-weight: 600;
+  color: #212529;
+}
+#dataDisplay {
+  padding: 20px;
+  font-size: 15px;
+  color: #495057;
+}
+
+#expandBtn {
+  padding: 5px 10px;
+  font-size: 14px;
+}
+
+.hide {
+  display: none !important;
+}
+
+#subSidebar::-webkit-scrollbar {
+  width: 6px;
+}
+#subSidebar::-webkit-scrollbar-track {
+  background: #f3f3f3;
+}
+#subSidebar::-webkit-scrollbar-thumb {
+  background-color: #bbb;
+  border-radius: 3px;
+}
+#subSidebar::-webkit-scrollbar-thumb:hover {
+  background-color: #999;
+}
+
+.navbar {
+  background-color: #ffffff !important;
+}
+.navbar-brand {
+  font-size: 18px;
+  color: #0d6efd !important;
+}
+.navbar .form-control {
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.navbar .bi-person-circle {
+  color: #0d6efd;
+}
